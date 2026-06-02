@@ -1,0 +1,12 @@
+Website Review - Feb 23, 2026
+
+All sections verified:
+1. Hero: Vanta dots working, buttons present, text visible
+2. Products: 4 cards (LV, MV, Rising Mains, Busduct) - Learn More and Request Custom Solution buttons present
+3. Key Sectors: 11 sectors in grid, dark background with swirl animation
+4. About: Company story, milestones, Why Choose Us, Core Values, Director profiles with photos
+5. Infrastructure: Video background working, alternating card layout with step numbers, highlight tags
+6. Navigation: Active state tracking working (Infrastructure highlighted when scrolled there)
+7. Still need to verify: Dispatches, Clients, Statistics, Certifications, Contact with Map
+
+Infrastructure section looks much better now - premium dark cards with video background, alternating layout, highlight tags.

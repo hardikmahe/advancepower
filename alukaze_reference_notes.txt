@@ -1,0 +1,19 @@
+Alukaze Reference Design Notes:
+- Dark background (pure black) with high contrast white text
+- Large hero with 3D/video background, minimal text
+- About section: asymmetric layout with photo on left, text center, blueprint on right
+- Product tabs with large images and clean cards
+- Seamless section transitions with no visible gaps
+- Concept visualization carousel/swiper
+- Clean typography with generous spacing
+- Green accent color for interactive elements
+- Smooth scroll-triggered animations
+- Cards with large images, subtle borders
+- Section dividers using dashed lines
+- Footer with minimal info
+Key takeaways for APCPL:
+1. Infrastructure needs large visual cards with images/icons, not basic grid
+2. Sections should flow seamlessly with no abrupt color changes
+3. Use scroll-triggered animations for reveal effects
+4. Cards should have depth with shadows and hover transforms
+5. Navigation should be smooth with scroll-to behavior
