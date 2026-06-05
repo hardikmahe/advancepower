@@ -456,7 +456,7 @@ export default function Careers() {
             </span>
             <h1 className="text-5xl md:text-6xl font-bold mb-6 text-black">
               Careers at{" "}
-              <span className="text-red-600">APCPL</span>
+              <span className="text-red-600">APCL</span>
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl">
               Be part of a 29-year legacy of engineering excellence. We are always looking for

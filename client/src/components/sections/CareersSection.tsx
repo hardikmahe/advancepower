@@ -255,7 +255,7 @@ export default function CareersSection() {
 
               {/* Stats */}
               <div className="p-6 rounded-2xl bg-white/[0.04] border border-white/10">
-                <h4 className="font-bold text-foreground mb-4">Life at APCPL</h4>
+                <h4 className="font-bold text-foreground mb-4">Life at APCL</h4>
                 <div className="space-y-4">
                   {[
                     { label: "Team Members", value: "500+" },

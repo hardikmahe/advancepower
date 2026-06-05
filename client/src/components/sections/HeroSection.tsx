@@ -62,7 +62,7 @@ export default function HeroSection() {
                 <span className="block text-red-600">Limited</span>
               </h1>
               <p className="text-lg text-gray-700 max-w-xl font-medium leading-relaxed">
-                Working under the brand name "ADVANCE(PTTA)" & "ADVANCE ULTRA(TTA)", we have been delivering world-class electrical power solutions for over 29 years. We design, manufacture, and supply customized M.V. Panels, L.V. Control Panels, Busducts(Air Insulated Compact/Sandwich), Rising Mains(Air Insulated Compact/Sandwich), Cable Trays, and more to Fortune 500 companies and leading industries worldwide. Our integrated manufacturing plant in Sector-63, Noida operates with world-class facilities to achieve international standards.
+                Working under the brand name "ADVANCE (PTTA)" & "ADVANCE ULTRA (TTA)", we have been delivering world-class electrical power solutions for over 29 years. We design, manufacture, and supply customized M.V. Panels, L.V. Control Panels, Busducts(Air Insulated Compact/Sandwich), Rising Mains(Air Insulated Compact/Sandwich), Cable Trays, and more to Fortune 500 companies and leading industries worldwide. Our integrated manufacturing plant in Sector-63, Noida operates with world-class facilities to achieve international standards.
               </p>
             </motion.div>
 

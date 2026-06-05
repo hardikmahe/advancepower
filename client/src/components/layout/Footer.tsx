@@ -22,7 +22,7 @@ export default function Footer() {
                 <span className="text-red-600 font-bold">AP</span>
               </div>
               <div>
-                <h3 className="text-lg font-bold text-black">APCPL</h3>
+                <h3 className="text-lg font-bold text-black">APCL</h3>
                 <p className="text-xs text-gray-500">Power Controls</p>
               </div>
             </div>
