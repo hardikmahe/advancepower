@@ -193,7 +193,7 @@ export default function CareersSection() {
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
               Build Your Career at{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-red-400">
-                APCPL
+                APCL
               </span>
             </h2>
           </TextReveal>

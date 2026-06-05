@@ -64,7 +64,7 @@ const whyChooseUs = [
 const directors = [
   {
     name: "Mr. D.C. Gupta",
-    title: "Managing Director",
+    title: "Director",
     image: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663079626166/DoIxNQvVoKVanlBF.JPG",
     experience: "45 years in Electrical & Mechanical Engineering",
     quote: "Quality is our responsibility",
@@ -72,7 +72,7 @@ const directors = [
   },
   {
     name: "Mr. Vinod Maheshwari",
-    title: "Managing Director",
+    title: "Director",
     image: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663079626166/bPVJKYQgcbPTaiZp.JPG",
     experience: "35 years in Electrical & Mechanical Engineering",
     quote: "Advance is one Family",
@@ -80,7 +80,7 @@ const directors = [
   },
   {
     name: "Mr. P.C. Pathak",
-    title: "Managing Director",
+    title: "Director",
     image: "/assets/PC Pathak.jpeg",
     experience: "39 years in Electrical Engineering",
     quote: "Delighting customers through quality, trust, and excellence",
