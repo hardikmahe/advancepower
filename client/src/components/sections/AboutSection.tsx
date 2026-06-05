@@ -81,7 +81,7 @@ const directors = [
   {
     name: "Mr. P.C. Pathak",
     title: "Managing Director",
-    image: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663079626166/bPVJKYQgcbPTaiZp.JPG",
+    image: "/assets/PC Pathak.jpeg",
     experience: "39 years in Electrical Engineering",
     quote: "Delighting customers through quality, trust, and excellence",
     education: "Bachelor's in Electrical Engineering from Politechnic Nainital",
@@ -89,7 +89,7 @@ const directors = [
   {
     name: "Mr. Apoorv Maheshwari",
     title: "Executive Head",
-    image: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663079626166/bPVJKYQgcbPTaiZp.JPG",
+    image: "/assets/Apoorv Maheshwari.jpeg",
     experience: "8 years in District Court of Law & 4 years in Electrical Engineering",
     quote: "Engineered for quality, Built for performance",
     education: "Bachelor's in Law & Commerce from Sharda University",

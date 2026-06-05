@@ -61,11 +61,11 @@ const certifications = [
   },
   {
     icon: <Award className="w-10 h-10" />,
-    title: "Type Tested IEC 61439-/1 & /2",
-    subtitle: "L.T. Switchboard Testing",
-    description: "Comprehensive type testing for low-voltage switchboards and controlgear assemblies as per international standard IEC 61439, ensuring reliability and performance.",
+    title: "ZED Certified Manufacturing",
+    subtitle: "Zero Defect Zero Effect",
+    description: "Recognition for maintaining world-class manufacturing practices focused on quality, sustainability, operational excellence, and environmental responsibility.",
     color: "from-cyan-500 to-cyan-700",
-    features: ["Performance Verified", "International Standard", "Quality Assured"],
+    features: ["Manufacturing Excellence", "Eco-Friendly Practices", "Quality Driven"],
   },
 ];
 
