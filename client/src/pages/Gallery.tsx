@@ -234,6 +234,22 @@ const galleryItems = [
 
 const categories = ["All", "Panels", "Projects"];
 
+const optimizeImage = (src: string, width: number, height?: number) => {
+  const params = new URLSearchParams({
+    url: src,
+    w: String(width),
+    fm: "webp",
+    q: height ? "72" : "84",
+  });
+
+  if (height) {
+    params.set("h", String(height));
+    params.set("fit", "cover");
+  }
+
+  return `/.netlify/images?${params.toString()}`;
+};
+
 export default function Gallery() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
@@ -322,7 +338,7 @@ export default function Gallery() {
                   onClick={() => openLightbox(idx)}
                 >
                   <img
-                    src={item.thumb}
+                    src={optimizeImage(item.thumb, 640, 640)}
                     alt={item.caption}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                     loading="lazy"
@@ -374,7 +390,7 @@ export default function Gallery() {
               onClick={(e) => e.stopPropagation()}
             >
               <img
-                src={filtered[lightboxIndex].src}
+                src={optimizeImage(filtered[lightboxIndex].src, 1800)}
                 alt={filtered[lightboxIndex].caption}
                 className="max-w-full max-h-[80vh] object-contain rounded-lg"
               />
